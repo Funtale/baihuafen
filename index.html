@@ -7,7 +7,7 @@
 <meta name="description" content="百化分双向记忆训练器：随机双向练习、精确与近似关系辨析、错题回炉、本地保存与 JSON 备份。">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
-<title>百化分双向记忆训练器 V5.0</title>
+<title>百化分双向记忆训练器 V5.1</title>
 <style>
 :root{--ink:#172b4d;--muted:#66758a;--line:#e2e8f0;--paper:#fff;--bg:#f3f6fa;--blue:#2458a6;--blue2:#eaf1fc;--green:#16845b;--greenbg:#e8f6ef;--red:#b42318;--redbg:#fff0ee;--amber:#946200;--amberbg:#fff6df;--shadow:0 8px 28px rgba(23,43,77,.07);--radius:18px}
 *{box-sizing:border-box}html{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans SC",sans-serif;color:var(--ink);background:var(--bg)}body{margin:0;min-height:100vh;padding:0 0 env(safe-area-inset-bottom)}button,input{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible{outline:3px solid rgba(36,88,166,.24);outline-offset:2px}.shell{max-width:1120px;margin:0 auto;padding:20px 18px 56px}.topbar{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:20px}.brand{display:flex;align-items:center;gap:12px}.brandmark{width:44px;height:44px;border-radius:14px;background:var(--ink);color:white;display:grid;place-items:center;font-weight:800;font-size:1.118rem;letter-spacing:-1px}.brand h1{font-size:1.059rem;margin:0 0 3px}.brand p{font-size:0.824rem;color:var(--muted);margin:0}.local-status{font-size:0.824rem;color:var(--green);background:var(--greenbg);border-radius:999px;padding:7px 11px;white-space:nowrap}.nav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}.nav button,.btn{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:12px;padding:10px 14px;font-weight:650}.nav button.active{background:var(--ink);color:#fff;border-color:var(--ink)}.btn.primary{background:var(--blue);color:#fff;border-color:var(--blue)}.btn.soft{background:var(--blue2);color:var(--blue);border-color:#d8e5fa}.btn.danger{color:var(--red);border-color:#f0c7c3;background:#fff}.btn.small{padding:7px 10px;font-size:0.824rem;border-radius:10px}.btn:disabled{opacity:.45;cursor:not-allowed}.view{display:none}.view.active{display:block}.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px}.hero{background:linear-gradient(130deg,#172b4d,#274f83);color:#fff;border:0;overflow:hidden;position:relative}.hero:after{content:"%";position:absolute;right:24px;top:-34px;font-size:11.176rem;font-weight:800;opacity:.07;line-height:1}.hero h2{font-size:1.529rem;margin:0 0 8px;position:relative}.hero p{color:#d7e2f2;margin:0;max-width:620px;line-height:1.7;position:relative}.hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px;position:relative}.hero .btn{background:#fff;color:var(--ink);border-color:#fff}.hero .btn.secondary{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.35)}.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:16px 0}.metric{background:#fff;border:1px solid var(--line);border-radius:15px;padding:16px}.metric .label{font-size:0.824rem;color:var(--muted)}.metric .value{font-size:1.529rem;font-weight:800;margin-top:5px;letter-spacing:-.5px}.metric .sub{font-size:0.824rem;color:var(--muted);margin-top:3px}.section-title{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:22px 0 12px}.section-title h2{font-size:1.059rem;margin:0}.section-title p{font-size:0.824rem;color:var(--muted);margin:4px 0 0}.muted{color:var(--muted)}.small-text{font-size:0.824rem;color:var(--muted);line-height:1.65}.chips{display:flex;gap:8px;flex-wrap:wrap}.chip{font-size:0.824rem;border:1px solid var(--line);border-radius:999px;padding:6px 10px;color:var(--muted);background:#fff}.practice-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}.progress-wrap{height:8px;background:#e6ebf2;border-radius:99px;overflow:hidden;margin:10px 0 18px}.progress-bar{height:100%;width:0;background:var(--blue);border-radius:99px;transition:width .2s}.practice-grid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:16px;align-items:stretch}.feedback-card{min-height:300px}.question-card{border:2px solid #d5e2f6;min-height:300px}.eyebrow{font-size:0.824rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:750}.q-number{font-size:0.824rem;color:var(--muted)}.prompt-number{font-size:clamp(42px,7vw,68px);line-height:1.12;font-weight:820;letter-spacing:-2px;margin:24px 0 12px;overflow-wrap:anywhere}.prompt-instruction{font-size:0.882rem;color:#46566d;margin:0 0 18px}.answer-form{display:flex;gap:9px;margin-top:18px}.answer-input{min-width:0;flex:1;border:1.5px solid #cbd5e1;border-radius:13px;padding:14px 15px;font-size:1.176rem;font-weight:650;color:var(--ink);background:#fff}.answer-form .btn{min-width:94px}.hint{font-size:0.824rem;color:var(--muted);margin-top:10px;line-height:1.6}.feedback-top{display:flex;align-items:center;justify-content:space-between;gap:10px}.status-pill{font-size:0.824rem;font-weight:750;border-radius:999px;padding:6px 10px}.status-pill.good{color:var(--green);background:var(--greenbg)}.status-pill.bad{color:var(--red);background:var(--redbg)}.status-pill.warn{color:var(--amber);background:var(--amberbg)}.feedback-question{font-size:0.824rem;color:var(--muted);margin:16px 0 8px}.feedback-answer{font-size:1.412rem;font-weight:800;overflow-wrap:anywhere}.feedback-message{font-size:0.824rem;line-height:1.6;margin-top:8px}.exact-box{background:#f7f9fc;border:1px solid var(--line);border-radius:13px;padding:12px 14px;margin-top:14px}.exact-label{font-size:0.824rem;color:var(--muted);font-weight:700;margin-bottom:5px}.exact-value{font-size:1.118rem;font-weight:800;overflow-wrap:anywhere}.exact-meta{font-size:0.824rem;color:var(--muted);margin-top:5px;line-height:1.6}.cycle-note{font-size:0.824rem;color:var(--amber);margin-top:5px}.empty-feedback{height:100%;min-height:250px;display:grid;place-content:center;text-align:center;color:var(--muted);gap:8px}.empty-icon{font-size:2.0rem;opacity:.45}.completion{margin-top:16px}.completion h3{margin:0 0 8px;font-size:1.235rem}.completion-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0}.completion-stat{background:#f7f9fc;border:1px solid var(--line);border-radius:13px;padding:13px}.completion-stat b{display:block;font-size:1.353rem}.completion-stat span{font-size:0.824rem;color:var(--muted)}.bank-toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}.search{flex:1;min-width:180px;border:1px solid var(--line);border-radius:11px;padding:10px 12px;background:#fff}.bank-list{display:grid;gap:9px}.bank-row{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:12px;border:1px solid var(--line);border-radius:13px;padding:13px 14px;background:#fff}.pair-main{font-weight:750;font-size:0.882rem}.pair-meta{font-size:0.824rem;color:var(--muted);margin-top:4px;line-height:1.5}.toggle{width:46px;height:26px;border-radius:99px;border:0;background:#cbd5e1;position:relative;padding:0;transition:.15s}.toggle:after{content:"";position:absolute;width:20px;height:20px;background:#fff;border-radius:50%;top:3px;left:3px;box-shadow:0 1px 4px #0002;transition:.15s}.toggle.on{background:var(--green)}.toggle.on:after{left:23px}.add-form{display:grid;grid-template-columns:1fr 1fr 1.4fr auto;gap:9px;margin-top:12px}.field{width:100%;border:1px solid var(--line);border-radius:11px;padding:11px 12px;background:#fff;color:var(--ink);min-width:0}.field-label{font-size:0.824rem;color:var(--muted);display:block;margin:0 0 6px}.help-card{background:#f7f9fc;border:1px solid var(--line);border-radius:14px;padding:15px;line-height:1.7}.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:14px;background:#fff}table{width:100%;border-collapse:collapse;min-width:520px}th,td{text-align:left;padding:11px 13px;border-bottom:1px solid var(--line);font-size:0.824rem}th{background:#f7f9fc;color:var(--muted);font-size:0.824rem}tr:last-child td{border-bottom:0}.backup-actions{display:flex;gap:9px;flex-wrap:wrap}.notice{border-radius:12px;padding:12px 14px;font-size:0.824rem;line-height:1.65;background:var(--amberbg);color:#725000;border:1px solid #f0dfaa}.footer{margin-top:24px;text-align:center;color:#8290a3;font-size:0.824rem}.hidden{display:none!important}.toast{position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom));transform:translate(-50%,20px);background:#172b4d;color:#fff;padding:11px 16px;border-radius:12px;box-shadow:var(--shadow);font-size:0.824rem;opacity:0;pointer-events:none;transition:.2s;z-index:20;max-width:calc(100vw - 32px);text-align:center}.toast.show{opacity:1;transform:translate(-50%,0)}.modal-backdrop{position:fixed;inset:0;background:#10182888;display:grid;place-items:center;padding:16px;z-index:30}.modal{width:min(480px,100%);background:#fff;border-radius:18px;padding:22px;box-shadow:0 20px 60px #0003}.modal h3{margin:0 0 8px}.modal-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:18px}.right-actions{display:flex;gap:8px;flex-wrap:wrap}.danger-text{color:var(--red)}
@@ -103,11 +103,16 @@ html{font-size:calc(16px * var(--z))}.controls{margin-left:auto}.local-status{ma
 #cloud input,#cloud textarea{display:block;border:1px solid #a4b7ce;padding:10px;margin:8px 0;width:100%;border-radius:8px;font-size:16px}
 #cloud .btn{margin:3px 2px}#cloud [hidden]{display:none!important}#qr{display:block;margin:auto;width:min(100%,260px)}#syncMsg{color:#12625a;font-weight:bold}
 #cloudBtn{font-size:14px}header:has(#cloudBtn){flex-wrap:wrap}#delivery{padding:10px;background:#fff4d5;margin-top:10px;border-radius:10px}
+#history51 {font-size:15px;overflow-wrap:anywhere}
+#history51 h3{font-size:16px;margin:16px 0 6px;color:#143e6a}
+#history51 article,#held{padding:12px;background:#eef5fc;border-radius:12px;margin-bottom:8px;line-height:1.6}
+#history51 article div{white-space:pre-line;color:#375570;margin:4px 0}
+#history51 .btn{font-size:14px;padding:8px}#held{background:#fff2ce}.hint51{color:#476481;font-size:14px}
 </style></head>
 <body>
 <div class="shell">
   <header class="topbar">
-    <div class="brand"><div class="brandmark">百分</div><div><h1>百化分双向记忆训练器</h1><p>V5.0 · 双向记忆与速算修正</p></div></div>
+    <div class="brand"><div class="brandmark">百分</div><div><h1>百化分双向记忆训练器</h1><p>V5.1 · 双向记忆与速算修正</p></div></div>
     <div class="local-status" id="storageStatus">● 本地保存</div>
   <div class="controls" aria-label="字号"><button id="less" aria-label="缩小字号">A−</button><output id="size">100%</output><button id="more" aria-label="放大字号">A＋</button><button id="reset">重置</button></div><button id="cloudBtn" class="btn small" style="max-width:100%;white-space:normal">云同步 · 未开启</button>
 <dialog id="cloud" aria-label="云端同步">
@@ -123,13 +128,19 @@ html{font-size:calc(16px * var(--z))}.controls{margin-left:auto}.local-status{ma
  </section>
  <section id="boundPane" hidden>
  <p id="myTag"></p>
- <button class="btn primary" id="syncNow">立即同步</button>
+ <section id="held" hidden><p id="heldMsg"></p><button class="btn small" id="saveHeld">导出旧状态</button><button class="btn small" id="keepNew">合并新增</button><button class="btn small" id="ignoreNew">放弃隔离记录</button></section>
+ <label>备份备注（选填）<input id="note51" maxlength="60" placeholder="例如，调整题库前"></label>
+ <button class="btn primary" id="manual51">手动同步并备份</button>
+ <button class="btn" id="browse51">历史版本</button>
+ <p class="hint51">自动同步不占手动备份位置。完成练习后自动留档，优先保留上个练习日和上周的进度。</p>
+ <div id="history51" hidden></div>
+ <button class="btn" id="syncNow">仅同步</button>
  <button class="btn" id="ticket">添加设备</button>
  <button class="btn" id="devices">管理设备</button>
  <div id="devList"></div>
  <p>记录、错题、熟练方向和最近一轮进度自动同步。字号保留在本机。更换使用者前请先解绑并重置本机。</p>
  <button class="btn" id="leave">解绑本机</button>
- <details><summary>删除云空间</summary><p>永久删除云端记录，全部设备失去同步权限。其他设备上的离线副本仍保留。</p>
+ <details><summary>重置或删除云空间</summary><p>重置会清空各设备的学习进度并恢复推荐题库，保留历史版本和设备绑定。</p><button id="reset51" class="btn">重置云端学习数据</button><p>永久删除云端记录，全部设备失去同步权限。其他设备上的离线副本仍保留。</p>
  <button class="btn" id="eraseRoom">用恢复码确认删除</button></details>
  </section>
  <section id="delivery" hidden><strong id="keyTitle"></strong><canvas id="qr" hidden></canvas><textarea id="keyOut" readonly rows="3"></textarea><button class="btn" id="copyKey">复制</button><p id="keyHelp"></p></section>
@@ -449,7 +460,7 @@ function bind44(){
  window.addEventListener('storage',e=>{if(e.key===epochKey)location.reload()});
 }
 
-async function persist(fromCloud=false){if(resetting||initialEpoch!==epoch())return;state.updatedAt=Date.now();try{if(db&&!useLocalFallback){await new Promise((resolve,reject)=>{const tx=db.transaction('app','readwrite');tx.objectStore('app').put(state,'state');if(fromCloud)cloud5.save(tx);tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error);});}else localStorage.setItem(DB_NAME,JSON.stringify(state));if(!fromCloud)cloud5.schedule(state.activeSession&&state.attempts.length%10?6500:600);}catch(e){if(fromCloud)throw e;showToast('保存失败：请尽快导出 JSON 备份。');}}
+async function persist(fromCloud=false){if(resetting||initialEpoch!==epoch())return;if(!fromCloud&&cloud5.stale())return showToast('其他标签页已回档，请刷新');state.updatedAt=Date.now();try{if(db&&!useLocalFallback){await new Promise((resolve,reject)=>{const tx=db.transaction('app','readwrite');tx.objectStore('app').put(state,'state');if(fromCloud)cloud5.save(tx);tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error);});}else localStorage.setItem(DB_NAME,JSON.stringify(state));if(!fromCloud)cloud5.schedule(state.activeSession&&state.attempts.length%10?6500:600);}catch(e){if(fromCloud)throw e;showToast('保存失败：请尽快导出 JSON 备份。');}}
 function showToast(msg){const el=$('toast');el.textContent=msg;el.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),2500);}
 function switchView(view){currentView=view;document.querySelectorAll('.view').forEach(el=>el.classList.toggle('active',el.id==='view-'+view));document.querySelectorAll('.nav button').forEach(el=>el.classList.toggle('active',el.dataset.view===view));if(view==='home')renderHome();if(view==='bank')renderBank();if(view==='stats')renderStats();if(view==='practice')renderPractice();window.scrollTo({top:0,behavior:'smooth'});}
 function activePairs(){return state.pairs.filter(p=>p.enabled!==false);}
@@ -716,7 +727,7 @@ async function digest(data){
 const copy43=x=>JSON.parse(JSON.stringify(x));
 async function exportData(download=true,automatic=false){
  try{
- const data=copy43(state),payload={app:'Baihuafen',appVersion:'5.0',schemaVersion:2,exportedAt:new Date().toISOString(),data,checksum:await digest(data)};
+ const data=copy43(state),payload={app:'Baihuafen',appVersion:'5.1',schemaVersion:2,exportedAt:new Date().toISOString(),data,checksum:await digest(data)};
  const blob=new Blob([JSON.stringify(payload)],{type:'application/json'});if(!download)return blob;
  const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='百化分'+(automatic?'导入前':'')+'备份_'+payload.exportedAt.replace(/[:.]/g,'-')+'.json';
  document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),60000);
@@ -753,7 +764,7 @@ function combine43(input,replace,source=state){
  return validate(base)
 }
 async function apply43(input,replace){
- if(replace&&cloud5.bound())return showToast('覆盖前请先解绑云空间，或选择合并。')
+ if(replace&&cloud5.bound())return cloud5.replace(input)
  try{
  const next=upgrade44(combine43(input,replace));clearTimeout(draftSaveTimer);
  if(replace)await exportData(true,true);
@@ -2115,8 +2126,9 @@ const cloud5=(()=>{
   msg(c?'待同步':'未开启')
  }
  async function call(op,params={}){
-  const res=await fetch(api,{method:'POST',credentials:'omit',referrerPolicy:'no-referrer',headers:{'Content-Type':'application/json'},body:JSON.stringify({op,secret:c?.device,...params}),signal:AbortSignal.timeout(40000)})
-  if(!res.ok)throw Error(({403:c?'授权失效或验证失败':'邀请码或绑定凭证无效',429:'操作频繁，请等 10 分钟',409:'空间已满，请联系管理员'})[res.status]||'云端暂不可用')
+  const res=await fetch(api,{method:'POST',credentials:'omit',referrerPolicy:'no-referrer',headers:{'Content-Type':'application/json'},body:JSON.stringify({op,protocol:51,secret:c?.device,...params}),signal:AbortSignal.timeout(40000)})
+  if(res.status===412&&op==='commit')rerun=true
+  if(!res.ok)throw Error(({403:c?'授权失效或验证失败':'邀请码或绑定凭证无效',429:'操作频繁，请等 10 分钟',409:'空间已满，请联系管理员',412:'另一设备刚刚同步，请重试',413:'空间索引已满，请导出备份',426:'请更新到新版'})[res.status]||'云端暂不可用')
   return res.json()
  }
  function reveal(code,title,help,url){
@@ -2140,7 +2152,7 @@ const cloud5=(()=>{
   const k=result.box?await openBox(s.slice(1),result.box):await hash('key'+s)
   if(create)reveal(s,'立即保存个人恢复码','只在创建时显示一次。请保存在密码管理器中，勿转发。')
   const next={device,k,tag:result.tag}
-  localStorage.setItem(storage,JSON.stringify(next));c=next
+  localStorage.setItem(storage,JSON.stringify(next));c=next;seenTag=null;localStorage.removeItem(genKey)
   $('invite').value=$('joinCode').value='';draw()
   await sync()
  }
@@ -2180,49 +2192,219 @@ const cloud5=(()=>{
   const a=x.attempts.filter(r=>!b?.ids.has(r.id))
   return {a,changes,progress:stamp(x)!==b?.stamp}
  }
- async function sync(){
+ let generation=0,revision=0,pending=null,lastBook={},seenTag=null
+ const genKey=storage+'.generation'
+ const pin=()=>c.tag+'|'+generation
+ const fp=x=>hash(c.k+'|51|'+JSON.stringify(x))
+ const brief=x=>({
+  total:x.attempts.length,correct:x.attempts.filter(a=>a.correct).length,
+  wrong:Object.values(x.wrongBook).filter(w=>w.active).length,
+  custom:x.pairs.filter(p=>!p.builtin).length,
+  off:x.pairs.reduce((n,p)=>n+dirs.filter(d=>!allows(p,d)).length,0)
+ })
+ function line(b){return b.total+' 次作答 · 正确率 '+rate(b.correct,b.total)+' · 待复习 '+b.wrong}
+ function diff(x,y){
+  const a=brief(x),b=brief(y)
+  return ['作答','正确','待复习','自定义题','停练方向'].map((t,i)=>t+'  '+Object.values(a)[i]+' → '+Object.values(b)[i]).join('\n')
+ }
+ function clean(x){
+  const y=copy43(validate(x))
+  delete y.updatedAt
+  for(const p of y.pairs){delete p.createdAt;setMask(p,mask(p))}
+  return y
+ }
+ const cache=new Map()
+ async function pack(x,cat,note){
+  const y=clean(x),a=y.attempts;delete y.attempts
+  const chunks=[y]
+  for(let i=0;i<a.length;i+=96)chunks.push(a.slice(i,i+96))
+  const ids=await Promise.all(chunks.map(fp))
+  const known=new Set(cat.book.head?.ids||[])
+  const queue=ids.map((id,i)=>({id,i})).filter(o=>!known.has(o.id))
+  async function send(){
+   while(queue.length){
+    const {id,i}=queue.shift(),box=await seal(c.k,chunks[i])
+    check(box.length<400000,'本次数据过大，已保留原版本，请导出 JSON')
+    await call('block',{nonce:id,box})
+   }
+  }
+  await Promise.all([send(),send(),send()])
+  const nonce=await fp(ids)
+  const box=await seal(c.k,{key:nonce,...brief(x),note,device:/Android|iPhone|iPad|Mobile/i.test(navigator.userAgent)?'移动设备':'电脑'})
+  return {ids,nonce,box}
+ }
+ async function summary(entry){
+  const b=await openBox(c.k,entry.box)
+  check(b.key===entry.fp&&entry.fp===await fp(entry.ids),'版本索引校验失败，已停止')
+  return b
+ }
+ async function unpack(entry){
+  const b=await summary(entry)
+  const missing=entry.ids.filter(id=>!cache.has(id))
+  for(let i=0;i<missing.length;i+=10){
+   const ids=missing.slice(i,i+10),{parts}=await call('fetch',{ids})
+   for(const {id,body} of parts){
+    const raw=await openBox(c.k,body)
+    check(await fp(raw)===id,'快照校验失败，已停止')
+    cache.set(id,raw)
+   }
+  }
+  check(entry.ids.every(id=>cache.has(id)),'快照不完整，已保留原数据')
+  const [base,...pages]=entry.ids.map(id=>cache.get(id))
+  const y=copy43({...base,attempts:pages.flat()})
+  check(y.attempts.length===b.total,'记录条数异常')
+  return validate(y)
+ }
+ async function catalog(){
+  const cat=await call('catalog')
+  check(cat.gen>=generation&&cat.rev>=revision,'云端版本异常，已暂停上传')
+  return cat
+ }
+ async function commit(cat,kind,x,opts={}){
+  const data=x?await pack(x,cat,opts.note||''):{}
+  const result=await call('commit',{rev:cat.rev,gen:cat.gen,kind,...data,...opts.flags})
+  if(x)check(result.book.head.fp===data.nonce,'提交校验失败')
+  return result
+ }
+ function pendingUI(){
+  $('held').hidden=!pending
+  if(pending)$('heldMsg').textContent='云端已回档。已隔离本机旧状态，其中有 '+pending.ids.length+' 条未同步作答。仅合并新增作答，不恢复旧进度和开关。'
+  $('keepNew').disabled=!pending?.ids.length
+ }
+ function changedSince(x){return JSON.stringify(state)!==x}
+ function sameDevice(){return c&&!resetting&&read()?.tag===c.tag&&initialEpoch===epoch()&&(!seenTag||seenTag===localStorage.getItem(genKey))}
+ async function adopt(cat,y,snapshot,force=false){
+  check(sameDevice(),'本机绑定或代次已变化，请刷新')
+  if(changedSince(snapshot)){
+   rerun=true
+   throw Error('有新作答，正在重新合并')
+  }
+  const prev={state,shadow,generation,revision,baseline5}
+  const refresh=stamp(state)!==stamp(y)
+  state=copy43(y);shadow=copy43(y);baseline5=baseline(y);generation=cat.gen;revision=cat.rev
+  try{await persist(true)}catch(e){
+   state=prev.state;shadow=prev.shadow;generation=prev.generation;revision=prev.revision;baseline5=prev.baseline5;throw Error('本机未能保存，请导出 JSON 后刷新')
+  }
+  seenTag=pin();localStorage.setItem(genKey,seenTag);lastBook=cat.book
+  pendingUI();renderHome();renderStats();renderBank()
+  if(force)switchView('home')
+  else if(refresh&&currentView==='practice'){if(session(state))renderPractice();else switchView('home')}
+ }
+ function mergeDirection(remote,x,d){
+  const y=combine43(x,false,remote)
+  const pairs=new Map(y.pairs.map(p=>[pk(p),p]))
+  for(const [k,bits,v] of d.changes){const p=pairs.get(k);setMask(p,mask(p)&~bits|v&bits)}
+  return validate(y)
+ }
+ async function synchronize(manual=false,note=''){
   if(!c)return
-  const tag=c.tag
-  msg('同步中…')
-  const pulled=await pull()
-  if(!c||resetting||read()?.tag!==tag||initialEpoch!==epoch())return
-  const x=copy43(state),b=baseline5||shadow&&baseline(shadow)
-  const d=delta(x,b)
-  if(!baseline5&&shadow)d.changes=d.changes.filter(([k])=>!b.masks.has(k))
-  if(!pulled&&baseline5&&!d.a.length&&!d.changes.length&&!d.progress){msg('已同步 '+new Date().toLocaleTimeString());return}
-  if(d.a.length||d.changes.length||d.progress&&session(x)){
-   for(let i=0;i<Math.max(1,d.a.length);i+=48){
-    const attempts=d.a.slice(i,i+48),last=i+48>=d.a.length
-    const keys=new Set(attempts.map(questionKey))
-    const wrongBook=Object.fromEntries(Object.entries(x.wrongBook).filter(([k])=>keys.has(k)||!b))
-    const data={schemaVersion:1,pairs:x.pairs,attempts,wrongBook,activeSession:last&&d.progress?x.activeSession:null,completedSession:last&&d.progress?x.completedSession:null}
-    const box=await seal(c.k,{data,changes:i?[]:d.changes})
-    if(box.length>=450000)throw Error('批次过大，请导出备份')
-    await call('push',{box,nonce:await hash(JSON.stringify([tag,cursor,attempts.map(a=>a.id),i?[]:d.changes,stamp(x)]))})
+  clearTimeout(timer);msg('同步中…')
+  const cat=await catalog(),head=cat.book.head
+  if(!head&&revision)throw Error('云端缺少最新版本，已暂停')
+  if(!head&&generation===0)await pull()
+  const remote=head?(revision===cat.rev&&shadow?copy43(shadow):await unpack(head)):shadow
+  const snapshot=JSON.stringify(state),x=validate(JSON.parse(snapshot))
+  check(sameDevice(),'请刷新当前页面')
+  if(cat.gen!==generation){
+   const fresh=x.attempts.filter(a=>!baseline5?.ids.has(a.id)&&!remote.attempts.some(z=>z.id===a.id))
+   const local=delta(x,baseline5||baseline(remote))
+   if(fresh.length||local.changes.length||local.progress&&session(x)){
+    if(pending){pendingUI();throw Error('请先处理旧设备隔离记录')}
+    pending={x,ids:fresh.map(a=>a.id)}
    }
-   await pull()
+   await adopt(cat,remote,snapshot,true)
+   msg(pending?'回档已生效 · 有隔离记录':'已接收回档，请检查后再备份')
+   return false
   }
-  if(!c||resetting||read()?.tag!==tag||initialEpoch!==epoch())return
-  if(shadow){
-   const newer=delta(state,baseline(x))
-   const merged=combine43(shadow,false)
-   const local=new Map(newer.changes.map(([k,bits])=>[k,bits]))
-   const remote=new Map(shadow.pairs.map(p=>[pk(p),mask(p)]))
-   for(const p of merged.pairs){
-    const k=pk(p),bits=local.get(k)||0
-    if(remote.has(k))setMask(p,(mask(p)&bits)|(remote.get(k)&~bits))
-   }
-   const refresh=stamp(state)!==stamp(merged)
-   if(refresh&&currentView==='practice'&&state.activeSession&&($('answerInput')?.value||newer.a.length)){
-    msg('有新进度，暂停后同步');return
-   }
-   state=merged;baseline5=baseline(shadow)
-   await persist(true)
-   renderHome();renderStats();renderBank()
-   if(refresh&&currentView==='practice')renderPractice()
-   if(newer.a.length||newer.changes.length||newer.progress)rerun=true
+  if(baseline5){
+   const keys=new Set(x.attempts.map(a=>a.id))
+   check([...baseline5.ids].every(id=>keys.has(id)),'本机记录异常减少，已暂停上传，请先导出 JSON')
   }
-  msg('已同步 '+new Date().toLocaleTimeString())
+  const d=delta(x,baseline5||remote&&baseline(remote))
+  if(!baseline5&&remote)d.changes=d.changes.filter(([k])=>!remote.pairs.some(p=>pk(p)===k))
+  const y=remote?mergeDirection(remote,x,d):x
+  if(remote)check(y.attempts.length>=remote.attempts.length,'异常减少，已阻止上传')
+  if(stamp(y)!==stamp(x)&&currentView==='practice'&&x.activeSession&&$('answerInput')?.value)throw Error('有新进度，请答完或暂停后同步')
+  const protect=remote&&brief(y).off-brief(remote).off>=8
+  const complete=!!y.completedSession?.answered&&y.completedSession.id!==remote?.completedSession?.id
+  const writing=!head||manual||d.a.length||d.changes.length||d.progress&&session(x)&&stamp(y)!==stamp(remote)
+  const result=writing?await commit(cat,manual?'manual':'sync',y,{note,flags:{complete,protect:!!protect}}):cat
+  if(writing||revision!==cat.rev||!baseline5)await adopt(result,y,snapshot)
+  lastBook=result.book
+  const duplicate=manual&&cat.book.manual?.some(e=>e.fp===result.book.head.fp)
+  msg('已同步 · '+(manual?(duplicate?'已有相同备份':'手动备份已保存'):new Date().toLocaleTimeString()))
+  if(manual){$('note51').value='';await history51(result)}
+  return true
+ }
+ async function sync(){return synchronize()}
+ function actionButton(text,fn){
+  const el=document.createElement('button');el.className='btn small';el.textContent=text;el.onclick=()=>run(fn);return el
+ }
+ async function saveFile(x,label){
+  const data=copy43(validate(x)),payload={app:'Baihuafen',appVersion:'5.1',schemaVersion:2,exportedAt:new Date().toISOString(),data,checksum:await digest(data)}
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(payload)],{type:'application/json'}))
+  a.download='百化分_'+label+'_'+Date.now()+'.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),60000)
+ }
+ async function replaceCloud(kind,entry,input){
+  if(!await synchronize())return
+  check(!pending,'请先处理隔离记录')
+  const cat=await catalog()
+  check(cat.rev===revision,'云端已变化，请重新查看')
+  const x=entry?await unpack(entry):input
+  const snapshot=JSON.stringify(state)
+  if(!confirm((kind==='reset'?'重置整个云空间的学习数据？':kind==='import'?'覆盖云端和本机记录？':'恢复所选版本？')+'\n'+diff(state,x)+'\n将先保护当前版本，替换上一次回档保护。其他设备联网后跟随回档。'))return msg('已取消')
+  if(kind==='import')await exportData(true,true)
+  check(!changedSince(snapshot)&&sameDevice(),'状态已变化，请重试')
+  const result=await commit(cat,kind,entry?null:x,{flags:{choice:entry?.uid}})
+  check(result.gen===cat.gen+1&&(!entry||result.book.head.fp===entry.fp),'云端回档未确认')
+  await adopt(result,x,snapshot,true)
+  msg('已恢复 · 可撤销本次回档');await history51(result)
+ }
+ async function history51(cat){
+  cat=cat||await catalog()
+  const panel=$('history51');panel.hidden=false;panel.replaceChildren()
+  const {manual=[],auto=[],guard}=cat.book
+  for(const [title,rows,max] of [['手动备份',manual,3],['自动备份',auto,3],['回档或批量修改前',guard?[guard]:[],1]]){
+   const group=document.createElement('section'),h=document.createElement('h3')
+   h.textContent=title+'  '+rows.length+'/'+max;group.append(h);panel.append(group)
+   for(const entry of rows){
+    const item=document.createElement('article');group.append(item)
+    try{
+     const b=await summary(entry),d=document.createElement('strong'),info=document.createElement('div')
+     d.textContent=new Date(entry.at).toLocaleString('zh-CN',{hour12:false})
+     info.textContent=b.device+' · '+entry.tag.slice(0,8)+'\n'+line(b)+(b.note?'\n备注 · '+b.note:'')
+     item.append(d,info,actionButton('详情',async()=>{
+      const y=await unpack(entry)
+      alert('本机 → 所选版本\n'+diff(state,y)+'\n'+(y.activeSession?'本轮已答 '+y.activeSession.cursor+' 题':'没有未完成练习'))
+     }),actionButton('导出 JSON',async()=>saveFile(await unpack(entry),'历史')),actionButton(max===1?'撤销并恢复':'恢复',()=>replaceCloud('restore',entry)))
+    }catch{item.textContent='版本校验失败，已禁止恢复'}
+   }
+  }
+  panel.scrollIntoView({block:'nearest'})
+ }
+ async function handlePending(merge){
+  const item=pending
+  if(!item||!confirm(merge?'仅合并隔离的新增作答？':'仅保留回档后的记录？请确认已导出需要的旧数据。'))return
+  const before=copy43(state)
+  if(merge){
+   const x=copy43(item.x),ids=new Set(item.ids)
+   x.attempts=x.attempts.filter(a=>ids.has(a.id));x.wrongBook={};x.activeSession=x.completedSession=null
+   const used=new Set(x.attempts.map(a=>a.pairId))
+   x.pairs=x.pairs.filter(p=>used.has(p.id))
+   state=upgrade44(combine43(x,false))
+  }
+  pending=null
+  try{await persist(true)}catch(e){pending=item;state=before;throw e}
+  pendingUI();renderHome();renderBank();renderStats();await sync()
+ }
+ function controls51(){
+  pendingUI()
+  $('manual51').onclick=()=>run(()=>synchronize(true,$('note51').value.trim().slice(0,60)))
+  $('browse51').onclick=()=>run(()=>history51())
+  $('reset51').onclick=()=>run(()=>replaceCloud('reset',null,upgrade44(normalizeState({}))))
+  $('keepNew').onclick=()=>run(()=>handlePending(true))
+  $('ignoreNew').onclick=()=>run(()=>handlePending(false))
+  $('saveHeld').onclick=()=>run(()=>saveFile(pending.x,'隔离记录'))
  }
  function schedule(delay=900){
   if(!ready||!c||resetting)return
@@ -2232,13 +2414,13 @@ const cloud5=(()=>{
  async function run(action){
   if(busy){if(action===sync)rerun=true;else showToast('同步中，请稍候');return}
   if(!db||useLocalFallback||!crypto.subtle||!window.isSecureContext||location.protocol==='file:')return msg('请用 HTTPS 网站及正常存储模式')
-  if(read()?.tag!==c?.tag||initialEpoch!==epoch())return msg('绑定已变化，请刷新')
+  if(read()?.tag!==c?.tag||initialEpoch!==epoch()||c&&seenTag&&seenTag!==localStorage.getItem(genKey))return msg('绑定已变化，请刷新')
   busy=true;$('closeCloud').disabled=true
   try{await action()}catch(e){msg(e instanceof TypeError||e.name==='TimeoutError'?'网络异常，稍后重试':e.message||'同步失败')}
   finally{busy=false;$('closeCloud').disabled=false;if(rerun){rerun=false;schedule()}}
  }
  function forget(){
-  if(db&&!useLocalFallback)db.transaction("app","readwrite").objectStore("app").delete("cloud5");localStorage.removeItem(storage);c=null;shadow=null;cursor=0;baseline5=null;clearTimeout(timer);draw();hide()
+  if(db&&!useLocalFallback)db.transaction("app","readwrite").objectStore("app").delete("cloud5");localStorage.removeItem(storage);c=null;shadow=null;cursor=0;baseline5=null;pending=null;revision=generation=0;seenTag=null;cache.clear();localStorage.removeItem(genKey);$('history51').replaceChildren();pendingUI();clearTimeout(timer);draw();hide()
  }
  function hide(){$('delivery').hidden=true;$('keyOut').value='';$('qr').width=0;$('invite').value=$('joinCode').value=''}
  async function devices(){
@@ -2251,19 +2433,19 @@ const cloud5=(()=>{
   }
  }
  async function init(){
-  c=read();draw()
+  c=read();draw();seenTag=localStorage.getItem(genKey)
   if(c&&db&&!useLocalFallback){
    const memo=await new Promise(ok=>{const r=db.transaction('app').objectStore('app').get('cloud5');r.onsuccess=()=>ok(r.result);r.onerror=()=>ok(null)})
-   if(memo?.tag===c.tag){shadow=memo.shadow;cursor=memo.cursor;baseline5=shadow&&baseline(shadow)}
+   if(memo?.tag===c.tag){shadow=memo.shadow;cursor=memo.cursor;generation=memo.generation||0;revision=memo.revision||0;pending=memo.pending||null;baseline5=shadow&&baseline(shadow)}
   }
-  ready=true
+  controls51();ready=true
   $('cloudBtn').onclick=()=>$('cloud').showModal()
   $('cloud').oncancel=e=>{e.preventDefault();$('closeCloud').click()}
   $('closeCloud').onclick=()=>{
    if($('keyOut').value.startsWith('R')&&!confirm('已妥善保存个人恢复码？关闭后无法再次查看。'))return
    $('cloud').close()
   }
-  $('cloud').onclose=hide
+  $('cloud').onclose=()=>{hide();$('history51').hidden=true;$('note51').value=''}
   $('copyKey').onclick=()=>navigator.clipboard.writeText($('keyOut').value).then(()=>$('keyHelp').textContent='已复制，请妥善保存。').catch(()=>$('keyOut').select())
   $('createRoom').onclick=()=>run(()=>enroll(true));$('joinRoom').onclick=()=>run(()=>enroll(false))
   $('syncNow').onclick=()=>run(sync);$('devices').onclick=()=>run(devices)
@@ -2292,8 +2474,8 @@ const cloud5=(()=>{
   setInterval(()=>{if(!document.hidden&&navigator.onLine&&c&&!busy)schedule(100)},90000)
   if(c)schedule(50)
  }
- function save(tx){if(c)tx.objectStore('app').put({tag:c.tag,shadow,cursor},'cloud5')}
- return {init,schedule,save,forget,bound:()=>!!c}
+ function save(tx){if(c)tx.objectStore('app').put({tag:c.tag,shadow,cursor,generation,revision,pending},'cloud5')}
+ return {init,schedule,save,forget,stale:()=>!!(c&&seenTag&&seenTag!==localStorage.getItem(genKey)),replace:input=>{$('cloud').showModal();return run(()=>replaceCloud('import',null,upgrade44(combine43(input,true))))},bound:()=>!!c}
 })()
 
 init();
