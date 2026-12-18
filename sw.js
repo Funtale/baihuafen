@@ -2,7 +2,7 @@
 
 // Cache names are namespaced to this app. Never delete unrelated origin caches.
 const CACHE_PREFIX = 'baihuafen-trainer-share-';
-const CACHE_NAME = `${CACHE_PREFIX}v4.2`;
+const CACHE_NAME = `${CACHE_PREFIX}v4.3`;
 const APP_SCOPE_URL = new URL(self.registration.scope);
 const PRECACHE_PATHS = [
   './',

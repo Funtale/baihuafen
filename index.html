@@ -7,7 +7,7 @@
 <meta name="description" content="百化分双向记忆训练器：随机双向练习、精确与近似关系辨析、错题回炉、本地保存与 JSON 备份。">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
-<title>百化分双向记忆训练器 V4.2</title>
+<title>百化分双向记忆训练器 V4.3</title>
 <style>
 :root{--ink:#172b4d;--muted:#66758a;--line:#e2e8f0;--paper:#fff;--bg:#f3f6fa;--blue:#2458a6;--blue2:#eaf1fc;--green:#16845b;--greenbg:#e8f6ef;--red:#b42318;--redbg:#fff0ee;--amber:#946200;--amberbg:#fff6df;--shadow:0 8px 28px rgba(23,43,77,.07);--radius:18px}
 *{box-sizing:border-box}html{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans SC",sans-serif;color:var(--ink);background:var(--bg)}body{margin:0;min-height:100vh;padding:0 0 env(safe-area-inset-bottom)}button,input{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible{outline:3px solid rgba(36,88,166,.24);outline-offset:2px}.shell{max-width:1120px;margin:0 auto;padding:20px 18px 56px}.topbar{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:20px}.brand{display:flex;align-items:center;gap:12px}.brandmark{width:44px;height:44px;border-radius:14px;background:var(--ink);color:white;display:grid;place-items:center;font-weight:800;font-size:1.118rem;letter-spacing:-1px}.brand h1{font-size:1.059rem;margin:0 0 3px}.brand p{font-size:0.824rem;color:var(--muted);margin:0}.local-status{font-size:0.824rem;color:var(--green);background:var(--greenbg);border-radius:999px;padding:7px 11px;white-space:nowrap}.nav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}.nav button,.btn{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:12px;padding:10px 14px;font-weight:650}.nav button.active{background:var(--ink);color:#fff;border-color:var(--ink)}.btn.primary{background:var(--blue);color:#fff;border-color:var(--blue)}.btn.soft{background:var(--blue2);color:var(--blue);border-color:#d8e5fa}.btn.danger{color:var(--red);border-color:#f0c7c3;background:#fff}.btn.small{padding:7px 10px;font-size:0.824rem;border-radius:10px}.btn:disabled{opacity:.45;cursor:not-allowed}.view{display:none}.view.active{display:block}.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px}.hero{background:linear-gradient(130deg,#172b4d,#274f83);color:#fff;border:0;overflow:hidden;position:relative}.hero:after{content:"%";position:absolute;right:24px;top:-34px;font-size:11.176rem;font-weight:800;opacity:.07;line-height:1}.hero h2{font-size:1.529rem;margin:0 0 8px;position:relative}.hero p{color:#d7e2f2;margin:0;max-width:620px;line-height:1.7;position:relative}.hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px;position:relative}.hero .btn{background:#fff;color:var(--ink);border-color:#fff}.hero .btn.secondary{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.35)}.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:16px 0}.metric{background:#fff;border:1px solid var(--line);border-radius:15px;padding:16px}.metric .label{font-size:0.824rem;color:var(--muted)}.metric .value{font-size:1.529rem;font-weight:800;margin-top:5px;letter-spacing:-.5px}.metric .sub{font-size:0.824rem;color:var(--muted);margin-top:3px}.section-title{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:22px 0 12px}.section-title h2{font-size:1.059rem;margin:0}.section-title p{font-size:0.824rem;color:var(--muted);margin:4px 0 0}.muted{color:var(--muted)}.small-text{font-size:0.824rem;color:var(--muted);line-height:1.65}.chips{display:flex;gap:8px;flex-wrap:wrap}.chip{font-size:0.824rem;border:1px solid var(--line);border-radius:999px;padding:6px 10px;color:var(--muted);background:#fff}.practice-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}.progress-wrap{height:8px;background:#e6ebf2;border-radius:99px;overflow:hidden;margin:10px 0 18px}.progress-bar{height:100%;width:0;background:var(--blue);border-radius:99px;transition:width .2s}.practice-grid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:16px;align-items:stretch}.feedback-card{min-height:300px}.question-card{border:2px solid #d5e2f6;min-height:300px}.eyebrow{font-size:0.824rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:750}.q-number{font-size:0.824rem;color:var(--muted)}.prompt-number{font-size:clamp(42px,7vw,68px);line-height:1.12;font-weight:820;letter-spacing:-2px;margin:24px 0 12px;overflow-wrap:anywhere}.prompt-instruction{font-size:0.882rem;color:#46566d;margin:0 0 18px}.answer-form{display:flex;gap:9px;margin-top:18px}.answer-input{min-width:0;flex:1;border:1.5px solid #cbd5e1;border-radius:13px;padding:14px 15px;font-size:1.176rem;font-weight:650;color:var(--ink);background:#fff}.answer-form .btn{min-width:94px}.hint{font-size:0.824rem;color:var(--muted);margin-top:10px;line-height:1.6}.feedback-top{display:flex;align-items:center;justify-content:space-between;gap:10px}.status-pill{font-size:0.824rem;font-weight:750;border-radius:999px;padding:6px 10px}.status-pill.good{color:var(--green);background:var(--greenbg)}.status-pill.bad{color:var(--red);background:var(--redbg)}.status-pill.warn{color:var(--amber);background:var(--amberbg)}.feedback-question{font-size:0.824rem;color:var(--muted);margin:16px 0 8px}.feedback-answer{font-size:1.412rem;font-weight:800;overflow-wrap:anywhere}.feedback-message{font-size:0.824rem;line-height:1.6;margin-top:8px}.exact-box{background:#f7f9fc;border:1px solid var(--line);border-radius:13px;padding:12px 14px;margin-top:14px}.exact-label{font-size:0.824rem;color:var(--muted);font-weight:700;margin-bottom:5px}.exact-value{font-size:1.118rem;font-weight:800;overflow-wrap:anywhere}.exact-meta{font-size:0.824rem;color:var(--muted);margin-top:5px;line-height:1.6}.cycle-note{font-size:0.824rem;color:var(--amber);margin-top:5px}.empty-feedback{height:100%;min-height:250px;display:grid;place-content:center;text-align:center;color:var(--muted);gap:8px}.empty-icon{font-size:2.0rem;opacity:.45}.completion{margin-top:16px}.completion h3{margin:0 0 8px;font-size:1.235rem}.completion-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0}.completion-stat{background:#f7f9fc;border:1px solid var(--line);border-radius:13px;padding:13px}.completion-stat b{display:block;font-size:1.353rem}.completion-stat span{font-size:0.824rem;color:var(--muted)}.bank-toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}.search{flex:1;min-width:180px;border:1px solid var(--line);border-radius:11px;padding:10px 12px;background:#fff}.bank-list{display:grid;gap:9px}.bank-row{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:12px;border:1px solid var(--line);border-radius:13px;padding:13px 14px;background:#fff}.pair-main{font-weight:750;font-size:0.882rem}.pair-meta{font-size:0.824rem;color:var(--muted);margin-top:4px;line-height:1.5}.toggle{width:46px;height:26px;border-radius:99px;border:0;background:#cbd5e1;position:relative;padding:0;transition:.15s}.toggle:after{content:"";position:absolute;width:20px;height:20px;background:#fff;border-radius:50%;top:3px;left:3px;box-shadow:0 1px 4px #0002;transition:.15s}.toggle.on{background:var(--green)}.toggle.on:after{left:23px}.add-form{display:grid;grid-template-columns:1fr 1fr 1.4fr auto;gap:9px;margin-top:12px}.field{width:100%;border:1px solid var(--line);border-radius:11px;padding:11px 12px;background:#fff;color:var(--ink);min-width:0}.field-label{font-size:0.824rem;color:var(--muted);display:block;margin:0 0 6px}.help-card{background:#f7f9fc;border:1px solid var(--line);border-radius:14px;padding:15px;line-height:1.7}.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:14px;background:#fff}table{width:100%;border-collapse:collapse;min-width:520px}th,td{text-align:left;padding:11px 13px;border-bottom:1px solid var(--line);font-size:0.824rem}th{background:#f7f9fc;color:var(--muted);font-size:0.824rem}tr:last-child td{border-bottom:0}.backup-actions{display:flex;gap:9px;flex-wrap:wrap}.notice{border-radius:12px;padding:12px 14px;font-size:0.824rem;line-height:1.65;background:var(--amberbg);color:#725000;border:1px solid #f0dfaa}.footer{margin-top:24px;text-align:center;color:#8290a3;font-size:0.824rem}.hidden{display:none!important}.toast{position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom));transform:translate(-50%,20px);background:#172b4d;color:#fff;padding:11px 16px;border-radius:12px;box-shadow:var(--shadow);font-size:0.824rem;opacity:0;pointer-events:none;transition:.2s;z-index:20;max-width:calc(100vw - 32px);text-align:center}.toast.show{opacity:1;transform:translate(-50%,0)}.modal-backdrop{position:fixed;inset:0;background:#10182888;display:grid;place-items:center;padding:16px;z-index:30}.modal{width:min(480px,100%);background:#fff;border-radius:18px;padding:22px;box-shadow:0 20px 60px #0003}.modal h3{margin:0 0 8px}.modal-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:18px}.right-actions{display:flex;gap:8px;flex-wrap:wrap}.danger-text{color:var(--red)}
@@ -70,11 +70,23 @@ html{font-size:calc(16px * var(--z))}.controls{margin-left:auto}.local-status{ma
 .chain .line>span{display:inline-flex;align-items:center;gap:.16em;max-width:100%;min-width:0}
 .chain .line small{min-width:0}.chain .line .frac{flex-shrink:0}
 </style>
-</head>
+<style>
+#instant{border-radius:12px;padding:.48rem .7rem;margin:.6rem 0 0;font-size:1rem;line-height:1.42;overflow-wrap:anywhere;text-align:left}
+#instant.fail{color:#991b1b;background:#fff1f0;border:2px solid #ce342b;border-left-width:6px}
+#instant.pass{color:#086143;background:#e6f7ef}
+#instant.pass div{display:inline;margin-left:.6rem}
+#instant b{font-size:1.12em}
+.notices .notice{margin-bottom:12px;line-height:1.6}
+#preview43{width:min(92vw,440px);border:0;border-radius:18px;padding:22px;color:var(--ink);line-height:1.6;margin:auto}
+#preview43::backdrop{background:#12234188}
+#preview43 p{margin:12px 0}
+#preview43 form{display:flex;gap:8px;flex-wrap:wrap}
+@media(max-width:600px){#questionCard .q-number{display:none}#questionCard .prompt-number{margin:8px auto}#questionCard .prompt-instruction{margin:5px auto 9px}}
+</style></head>
 <body>
 <div class="shell">
   <header class="topbar">
-    <div class="brand"><div class="brandmark">百分</div><div><h1>百化分双向记忆训练器</h1><p>V4.2 · 双向记忆与速算修正</p></div></div>
+    <div class="brand"><div class="brandmark">百分</div><div><h1>百化分双向记忆训练器</h1><p>V4.3 · 双向记忆与速算修正</p></div></div>
     <div class="local-status" id="storageStatus">● 本地保存</div>
   <div class="controls" aria-label="字号"><button id="less" aria-label="缩小字号">A−</button><output id="size">100%</output><button id="more" aria-label="放大字号">A＋</button><button id="reset">重置</button></div></header>
   <nav class="nav" aria-label="主导航">
@@ -84,7 +96,7 @@ html{font-size:calc(16px * var(--z))}.controls{margin-left:auto}.local-status{ma
   </nav><div class="options"><label><input type="checkbox" id="quiz"> 先自主判断修正方向</label><label><input type="checkbox" id="example"> 自动展开速算示例</label></div>
 
   <main>
-    <section class="view active" id="view-home">
+    <section class="view active" id="view-home"><div class="notices"></div>
       <div class="card hero">
         <h2>每天两轮，把百化分练成条件反射。</h2>
         <p>所有启用题目统一随机出题，每个对应关系正向、反向各练一次。题库以近似记忆关系为主，程序会自动辨别精确与近似；答错题目在本轮末尾回炉一次，记录只保存在当前设备。</p>
@@ -152,8 +164,8 @@ html{font-size:calc(16px * var(--z))}.controls{margin-left:auto}.local-status{ma
       <div class="card"><div class="table-wrap"><table><thead><tr><th>题目方向</th><th>题目</th><th>最近错误</th><th>累计错误</th></tr></thead><tbody id="wrongTable"><tr><td colspan="4" class="muted">暂无错题</td></tr></tbody></table></div></div>
       <div class="section-title"><div><h2>数据备份与迁移</h2><p>不使用云端。导出文件包含题库开关、练习记录、错题状态和未完成进度。</p></div></div>
       <div class="card">
-        <div class="backup-actions"><button class="btn primary" id="exportBtn">导出完整 JSON</button><button class="btn" id="importBtn">导入 JSON（合并）</button><button class="btn danger" id="replaceBtn">导入并替换全部数据</button><input type="file" id="importFile" accept=".json,application/json" class="hidden"></div>
-        <div class="notice" style="margin-top:14px"><b>数据保护：</b>合并导入不会删除现有题目或记录；替换导入会先自动下载当前设备的备份，再执行替换。建议定期导出 JSON，并把不同日期的备份分别保存。</div>
+        <div class="backup-actions"><button class="btn primary" id="exportBtn">导出完整 JSON</button><button class="btn" id="importBtn">导入 JSON</button><button class="btn danger" id="undo43">恢复导入前快照</button><input type="file" id="importFile" accept=".json,application/json" class="hidden"></div>
+        <div class="notice" style="margin-top:14px"><b>数据保护：</b>合并导入不会删除现有题目或记录；覆盖前会发起备份下载。每次导入仅保留最近一次本机快照。建议定期导出 JSON，并把不同日期的备份分别保存。</div>
         <p class="small-text" id="backupInfo">本地数据库初始化中……</p>
       </div>
     </section>
@@ -162,6 +174,7 @@ html{font-size:calc(16px * var(--z))}.controls{margin-left:auto}.local-status{ma
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <div class="modal-backdrop hidden" id="confirmBackdrop"><div class="modal"><h3 id="confirmTitle">请确认</h3><p id="confirmText" class="small-text"></p><div class="modal-actions"><button class="btn" id="confirmCancel">取消</button><button class="btn primary" id="confirmOk">确认</button></div></div></div>
+<dialog id="preview43"><h2>导入预览</h2><p id="summary43"></p><p>合并会去重，保留本机题目开关，采用最近一轮进度。覆盖会替换全部练习数据。取消可保留原状。</p><form method="dialog"><button class="btn">取消</button><button type="button" class="btn primary" id="merge43">合并</button><button type="button" class="btn danger" id="replace43">覆盖</button></form></dialog>
 <script>
 'use strict';
 
@@ -340,7 +353,7 @@ async function recordAnswer(raw){const s=state.activeSession;if(!s)return;const 
   if(q.phase==='main'){s.mainDone++;if(!result.correct)s.firstPassWrong.push({id:uid(),pairId:q.pairId,direction:q.direction,phase:'retry'});}
   s.cursor++;
   if(s.cursor>=s.queue.length){if(!s.retriesAdded&&s.firstPassWrong.length){s.retriesAdded=true;s.queue.push(...shuffle(s.firstPassWrong));}else finishSession(s);}
-  await persist();renderPractice();if(state.activeSession&&state.activeSession.queue[state.activeSession.cursor]){const inp=$('answerInput');if(inp){inp.focus({preventScroll:true});}}
+  renderPractice();requestAnimationFrame(alignAnswer);if(state.activeSession&&state.activeSession.queue[state.activeSession.cursor]){const inp=$('answerInput');if(inp){inp.focus({preventScroll:true});requestAnimationFrame(alignAnswer);}}await persist();
 }
 function formatPrompt(q,pair){return q.direction==='p2d'?{number:pair.percent+'%',instruction:'请输入对应的分数分母 n（即 1/n）',placeholder:'例如 8 或 14.93'}:{number:'1/'+pair.denominator,instruction:'请输入对应百分数数值（不带 %）',placeholder:'例如 12.5 或 33.33'};}
 function errorOf(pair){
@@ -442,13 +455,13 @@ function renderFeedback(f){
 }
 function renderPractice(){const s=state.activeSession||state.completedSession;if(!s){$('questionCard').innerHTML='<div class="empty-feedback"><b>当前没有进行中的练习</b><span class="small-text">返回练习首页，开始新一轮。</span></div>';$('feedbackCard').innerHTML=renderFeedback(null);$('completionCard').classList.add('hidden');$('progressText').textContent='未开始';$('progressBar').style.width='0%';return;}
   $('sessionMode').textContent=s.mode==='filtered'?'筛选专项':s.mode==='wrong'?'错题专项':'正常训练';$('feedbackCard').innerHTML=renderFeedback(s.lastFeedback);
-  if(s.status==='completed'||!state.activeSession){$('questionCard').innerHTML=`<div class="eyebrow">本轮完成</div><h2 style="font-size:1.412rem;margin:18px 0 8px">训练结束</h2><p class="muted">${s.mode==='filtered'?'筛选专项':s.mode==='wrong'?'错题专项':'正常训练'}已完成。错题回炉仍未答对的题目会保留在错题本中。</p><div class="completion-grid"><div class="completion-stat"><b>${s.correct}</b><span>正确次数</span></div><div class="completion-stat"><b>${s.wrong}</b><span>错误次数</span></div><div class="completion-stat"><b>${s.approxCount}</b><span>近似答案</span></div></div><div class="right-actions"><button class="btn primary" id="newRoundBtn">再练一轮</button><button class="btn" id="homeAfterBtn">返回首页</button></div>`;$('progressText').textContent='本轮已完成';$('progressBar').style.width='100%';$('completionCard').classList.add('hidden');$('newRoundBtn').onclick=()=>s.mode==='filtered'?switchView('bank'):startSession('all');if(s.mode==='filtered')$('newRoundBtn').textContent='返回筛选';$('homeAfterBtn').onclick=()=>switchView('home');return;}
+  if(s.status==='completed'||!state.activeSession){$('questionCard').innerHTML=`${instant(s.lastFeedback)}<div class="notices"></div><div class="eyebrow">本轮完成</div><h2 style="font-size:1.412rem;margin:18px 0 8px">训练结束</h2><p class="muted">${s.mode==='filtered'?'筛选专项':s.mode==='wrong'?'错题专项':'正常训练'}已完成。错题回炉仍未答对的题目会保留在错题本中。</p><div class="completion-grid"><div class="completion-stat"><b>${s.correct}</b><span>正确次数</span></div><div class="completion-stat"><b>${s.wrong}</b><span>错误次数</span></div><div class="completion-stat"><b>${s.approxCount}</b><span>近似答案</span></div></div><div class="right-actions"><button class="btn primary" id="newRoundBtn">再练一轮</button><button class="btn" id="homeAfterBtn">返回首页</button></div>`;notices();$('progressText').textContent='本轮已完成';$('progressBar').style.width='100%';$('completionCard').classList.add('hidden');$('newRoundBtn').onclick=()=>s.mode==='filtered'?switchView('bank'):startSession('all');if(s.mode==='filtered')$('newRoundBtn').textContent='返回筛选';$('homeAfterBtn').onclick=()=>switchView('home');return;}
   const q=s.queue[s.cursor];if(!q){$('questionCard').innerHTML='';return;}const pair=getPair(q.pairId);const p=formatPrompt(q,pair);const total=s.queue.length;const denominator=s.retriesAdded?total:s.mainTotal;const done=s.cursor;const phase=q.phase==='retry'?'错题回炉':'首次练习';$('progressText').textContent=`第 ${Math.min(done+1,denominator)} / ${denominator} 题 · ${phase}${s.retriesAdded?'（含回炉）':''}`;$('progressBar').style.width=Math.min(100,done/Math.max(1,denominator)*100)+'%';
-  $('questionCard').innerHTML=`<div class="eyebrow">${q.direction==='p2d'?'百分数 → 分母':'分数 → 百分数'}　·　${phase}</div><div class="q-number" style="margin-top:7px">本轮随机题目</div><div class="prompt-number">${q.direction==='p2d'?escapeHtml(p.number):frac(escapeHtml(pair.denominator))}</div><p class="prompt-instruction">${escapeHtml(p.instruction)}</p><form id="answerForm"><div class="answer-form"><input class="answer-input" id="answerInput" name="answer" type="text" inputmode="decimal" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${escapeHtml(p.placeholder)}" value="${escapeHtml(s.draft||'')}" aria-label="输入答案"><button class="btn primary" type="submit">提交</button></div></form><div class="practice-reminder">直接输入数字，百分号自动补上。答题后查看速算误差。</div><div class="hint">按 Enter 提交。每道题的正向与反向各出现一次；答错题目会在本轮末尾回炉一次。</div>`;
+  $('questionCard').innerHTML=`<div class="eyebrow">${q.direction==='p2d'?'百分数 → 分母':'分数 → 百分数'}　·　${phase}</div><div class="q-number" style="margin-top:7px">本轮随机题目</div><div class="prompt-number">${q.direction==='p2d'?escapeHtml(p.number):frac(escapeHtml(pair.denominator))}</div><p class="prompt-instruction">${escapeHtml(p.instruction)}</p><form id="answerForm"><div class="answer-form"><input class="answer-input" id="answerInput" name="answer" type="text" inputmode="decimal" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${escapeHtml(p.placeholder)}" value="${escapeHtml(s.draft||'')}" aria-label="输入答案"><button class="btn primary" type="submit">提交</button></div></form>${instant(s.lastFeedback)}<div class="practice-reminder">直接输入数字，百分号自动补上。答题后查看速算误差。</div><div class="hint">按 Enter 提交。每道题的正向与反向各出现一次；答错题目会在本轮末尾回炉一次。</div>`;
   $('answerForm').addEventListener('submit',e=>{e.preventDefault();if(state.activeSession?.queue[state.activeSession.cursor]?.id===q.id)submitCurrent($('answerInput').value);});$('answerInput').addEventListener('input',e=>{if(state.activeSession){state.activeSession.draft=e.target.value;clearTimeout(draftSaveTimer);draftSaveTimer=setTimeout(()=>persist(),350);}});
 }
 function rate(correct,total){return total?Math.round(correct/total*100)+'%':'—';}
-function renderHome(){
+function renderHome(){notices();
   const enabled=activePairs().length,attempts=state.attempts,correct=attempts.filter(a=>a.correct).length;
   const exactCount=state.pairs.filter(isExactRelation).length,approxCount=state.pairs.length-exactCount;
   $('enabledCount').textContent=enabled;
@@ -509,13 +522,149 @@ function renderStats(){const a=state.attempts;const f=a.filter(x=>x.direction===
   const rows=[];for(const [key,w] of Object.entries(state.wrongBook)){if(!w.active)continue;const [pid,dir]=key.split('|');const p=getPair(pid);if(!p)continue;rows.push({p,w,dir});}rows.sort((x,y)=>(y.w.updatedAt||0)-(x.w.updatedAt||0));$('wrongTable').innerHTML=rows.length?rows.map(({p,w,dir})=>`<tr><td>${dir==='p2d'?'百分数 → 分母':'分数 → 百分数'}</td><td>${escapeHtml(p.percent)}% ↔ 1/${escapeHtml(p.denominator)}</td><td>${w.lastWrongAt?new Date(w.lastWrongAt).toLocaleString('zh-CN'):'—'}</td><td>${w.wrongCount||0}</td></tr>`).join(''):'<tr><td colspan="4" class="muted">暂无待复习错题</td></tr>';
   $('backupInfo').textContent=`题目 ${state.pairs.length} 条（启用 ${activePairs().length} 条）；作答记录 ${a.length} 条；最近保存：${new Date(state.updatedAt).toLocaleString('zh-CN')}。`;
 }
-function exportData(download=true){const payload={app:'百化分双向记忆训练器',schemaVersion:1,exportedAt:new Date().toISOString(),state};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});if(!download)return blob;const url=URL.createObjectURL(blob);const a=document.createElement('a');const stamp=new Date().toISOString().replace(/[:.]/g,'-');a.href=url;a.download=`百化分备份_${stamp}.json`;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);showToast('JSON备份已生成。');}
-function mergeStates(current,incoming){const incomingState=incoming.state||incoming;if(!incomingState||incomingState.schemaVersion!==1)throw new Error('无法识别该备份文件版本。');const merged=normalizeState(current);const pairMap=new Map(merged.pairs.map(p=>[pairKey(p.percent,p.denominator),p]));for(const p of incomingState.pairs||[]){if(!parseDecimal(p.percent).n||!parseDecimal(p.denominator).n)throw Error('题目数值不能为零');const k=pairKey(p.percent,p.denominator);const old=pairMap.get(k);if(old){/* 合并时保留本设备现有启用状态，避免导入旧备份意外重新启用题目。 */if(!old.note&&p.note)old.note=p.note;}else{const cp={...p,id:p.id||uid(),builtin:!!p.builtin,enabled:p.enabled!==false};merged.pairs.push(cp);pairMap.set(k,cp);}}
-  const attemptMap=new Map(merged.attempts.map(a=>[a.id,a]));for(const a of incomingState.attempts||[])if(!attemptMap.has(a.id))attemptMap.set(a.id,a);merged.attempts=[...attemptMap.values()];for(const [k,w] of Object.entries(incomingState.wrongBook||{})){const old=merged.wrongBook[k];if(!old||(w.updatedAt||0)>(old.updatedAt||0))merged.wrongBook[k]=w;}
-  if(!merged.activeSession&&incomingState.activeSession)merged.activeSession=incomingState.activeSession;if(!merged.completedSession&&incomingState.completedSession)merged.completedSession=incomingState.completedSession;return merged;}
+
+function instant(f){
+ if(!f)return '';
+ const p=getPair(f.pairId),d=f.direction==='p2d';
+ const prompt=d?p.percent+'%':'1/'+p.denominator,answer=d?'分母 '+p.denominator:p.percent+'%';
+ return `<div id="instant" role="${f.correct?'status':'alert'}" class="${f.correct?'pass':'fail'}"><strong>${f.correct?'✓ 上一题正确':'✕ 上一题回答错误'}</strong>${f.correct?'':'　你填 '+escapeHtml(f.typed)+(d?'':'%')}<div>${escapeHtml(prompt)} → <b>${escapeHtml(answer)}</b></div></div>`
+}
+function alignAnswer(){
+ if(currentView!=='practice'||innerWidth>850)return;
+ const el=$('instant')||$('answerForm');if(!el)return;
+ const v=window.visualViewport,top=v?.offsetTop||0,h=v?.height||innerHeight;
+ const end=el.getBoundingClientRect().bottom-top+12;
+ const start=(document.querySelector('.prompt-number')||el).getBoundingClientRect().top-top-8;
+ if(end>h||start<0)window.scrollBy({top:Math.max(end-h,Math.min(0,start)),behavior:'instant'})
+}
+const reminderKey=DB_NAME+'.notice43';
+function memo(){try{return JSON.parse(localStorage.getItem(reminderKey))||{}}catch{return {}}}
+function remember(values){try{localStorage.setItem(reminderKey,JSON.stringify({...memo(),...values}))}catch{}notices()}
+function due(m,n,now=Date.now()){
+ return now>=(m.until||0)&&(m.time?n-m.count>=100||(n>m.count&&now-m.time>=2592000000):n>=50)
+}
+function notices(){
+ const m=memo(),n=state.attempts.length;
+ for(const el of document.querySelectorAll('.notices')){
+ el.innerHTML=(!m.seen?'<div class="notice">练习记录只保存在当前设备、浏览器和网址。换机或清理数据前，请在「统计与备份」导出 JSON。 <button class="btn" data-seen>知道了</button></div>':'')+
+ (due(m,n)?`<div class="notice">已练习 ${n} 次，建议备份进度。 <button class="btn" data-save>导出 JSON</button> <button class="btn" data-later>明天提醒</button></div>`:'');
+ el.querySelector('[data-seen]')?.addEventListener('click',()=>remember({seen:true}));
+ el.querySelector('[data-save]')?.addEventListener('click',()=>exportData());
+ el.querySelector('[data-later]')?.addEventListener('click',()=>remember({until:Date.now()+86400000}));
+ }
+}
+function check(ok,msg='备份数据不完整或格式错误'){if(!ok)throw Error(msg)}
+function validate(x){
+ const id=s=>typeof s==='string'&&/^[\w-]{1,128}$/.test(s),bool=b=>typeof b==='boolean',num=n=>Number.isSafeInteger(n)&&n>=0;
+ const obj=o=>o&&typeof o==='object'&&!Array.isArray(o);
+ check(x?.schemaVersion===1&&Array.isArray(x.pairs)&&x.pairs.length&&Array.isArray(x.attempts)&&obj(x.wrongBook));
+ const ids=new Set(),keys=new Set(),records=new Set();
+ for(const p of x.pairs){
+ check(id(p.id)&&!ids.has(p.id)&&bool(p.enabled)&&typeof p.note==='string');
+ for(const n of [p.percent,p.denominator])check(typeof n==='string'&&n.length<=128&&parseDecimal(n).n>0n);
+ const k=pairKey(p.percent,p.denominator);check(!keys.has(k));keys.add(k);ids.add(p.id)
+ }
+ const ref=q=>ids.has(q.pairId)&&['p2d','d2p'].includes(q.direction);
+ for(const a of x.attempts){
+ check(id(a.id)&&id(a.sessionId)&&!records.has(a.id)&&ref(a)&&bool(a.correct)&&num(a.at)&&typeof a.typed==='string');records.add(a.id)
+ }
+ for(const [k,w] of Object.entries(x.wrongBook)){
+ const [pairId,direction,...rest]=k.split('|');check(!rest.length&&ref({pairId,direction})&&bool(w.active)&&num(w.wrongCount)&&num(w.updatedAt)&&(!w.lastWrongAt||num(w.lastWrongAt)))
+ }
+ for(const s of [x.activeSession,x.completedSession]){
+ if(s==null)continue;
+ check(id(s.id)&&Array.isArray(s.queue)&&s.queue.length&&Array.isArray(s.firstPassWrong)&&[s.cursor,s.mainTotal,s.mainDone,s.correct,s.wrong,s.approxCount,s.startedAt].every(num));
+ check(s.mainTotal>0&&s.mainTotal<=s.queue.length&&s.mainDone<=s.mainTotal&&s.cursor===s.correct+s.wrong&&bool(s.retriesAdded)&&typeof s.draft==='string');
+ check(s===x.activeSession?s.cursor<s.queue.length&&s.status!=='completed':s.cursor===s.queue.length&&num(s.finishedAt));
+ for(const q of [...s.queue,...s.firstPassWrong])check(ref(q)&&id(q.id)&&['main','retry'].includes(q.phase));
+ const f=s.lastFeedback;if(f)check(ref(f)&&bool(f.correct)&&typeof f.typed==='string'&&num(f.answeredAt))
+ }
+ return x
+}
+async function digest(data){
+ check(globalThis.crypto?.subtle,'请通过 HTTPS、本机地址或独立 HTML 打开以校验备份');
+ const bytes=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(JSON.stringify(data)));
+ return Array.from(new Uint8Array(bytes),b=>b.toString(16).padStart(2,'0')).join('')
+}
+const copy43=x=>JSON.parse(JSON.stringify(x));
+async function exportData(download=true,automatic=false){
+ try{
+ const data=copy43(state),payload={app:'Baihuafen',appVersion:'4.3',schemaVersion:2,exportedAt:new Date().toISOString(),data,checksum:await digest(data)};
+ const blob=new Blob([JSON.stringify(payload)],{type:'application/json'});if(!download)return blob;
+ const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='百化分'+(automatic?'导入前':'')+'备份_'+payload.exportedAt.replace(/[:.]/g,'-')+'.json';
+ document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),60000);
+ if(!automatic)showConfirm('已发起下载','请检查 JSON 文件是否已保存。确认后将重新计算提醒周期。',()=>remember({time:Date.now(),count:data.attempts.length,until:0}),'已保存')
+ }catch(e){if(automatic||!download)throw e;showToast(e.message)}
+}
+function combine43(input,replace){
+ const base=normalizeState(replace?{pairs:[]}:copy43(state)),incoming=copy43(input);
+ const pairs=new Map(base.pairs.map(p=>[pairKey(p.percent,p.denominator),p])),taken=new Set(base.pairs.map(p=>p.id)),mapping=new Map();
+ for(const p of incoming.pairs){
+ const old=pairs.get(pairKey(p.percent,p.denominator)),key=p.id;
+ if(old)p.id=old.id;else if(taken.has(key))p.id=uid();
+ taken.add(p.id);mapping.set(key,p.id)
+ }
+ const remap=q=>q.pairId=mapping.get(q.pairId);
+ incoming.attempts.forEach(remap);
+ incoming.wrongBook=Object.fromEntries(Object.entries(incoming.wrongBook).map(([k,w])=>{const [id,d]=k.split('|');return [mapping.get(id)+'|'+d,w]}));
+ for(const s of [incoming.activeSession,incoming.completedSession])if(s){
+ [...s.queue,...s.firstPassWrong].forEach(remap);if(s.lastFeedback)remap(s.lastFeedback)
+ }
+ if(replace)return validate(normalizeState(incoming));
+ for(const p of incoming.pairs)if(!pairs.has(pairKey(p.percent,p.denominator)))base.pairs.push(p);
+ const attempts=new Map(base.attempts.map(a=>[a.id,a]));
+ for(const a of incoming.attempts)if(!attempts.has(a.id))attempts.set(a.id,a);
+ base.attempts=[...attempts.values()].sort((a,b)=>a.at-b.at);
+ for(const [k,w] of Object.entries(incoming.wrongBook))if(!base.wrongBook[k]||base.wrongBook[k].updatedAt<w.updatedAt)base.wrongBook[k]=w;
+ const counts=new Map();
+ for(const a of base.attempts)if(!a.correct)counts.set(questionKey(a),(counts.get(questionKey(a))||0)+1);
+ for(const [k,w] of Object.entries(base.wrongBook))w.wrongCount=Math.max(w.wrongCount,counts.get(k)||0);
+ const recent=[base.activeSession,base.completedSession,incoming.activeSession,incoming.completedSession].filter(Boolean);
+ const time=s=>s.finishedAt||s.lastFeedback?.answeredAt||s.startedAt;
+ recent.sort((a,b)=>time(b)-time(a)||b.cursor-a.cursor);
+ const latest=recent[0];base.activeSession=latest&&!latest.finishedAt?latest:null;base.completedSession=latest?.finishedAt?latest:null;
+ return validate(base)
+}
+async function apply43(input,replace){
+ try{
+ const next=combine43(input,replace);clearTimeout(draftSaveTimer);
+ if(replace)await exportData(true,true);
+ next.updatedAt=Date.now();
+ if(db&&!useLocalFallback)await new Promise((resolve,reject)=>{
+ const tx=db.transaction('app','readwrite'),store=tx.objectStore('app');
+ tx.oncomplete=resolve;tx.onabort=()=>reject(tx.error||Error('写入失败'));
+ store.put(state,'rollback43');store.put(next,'state')
+ });else{localStorage.setItem(DB_NAME+'.rollback43',JSON.stringify(state));localStorage.setItem(DB_NAME,JSON.stringify(next))}
+ state=next;remember({count:0,time:0,until:0});renderHome();renderBank();renderStats();renderPractice();showToast('已'+(replace?'覆盖':'合并')+'，可恢复导入前的数据')
+ }catch(e){showToast('导入失败，'+e.message)}
+}
+function preview43(input,label){
+ validate(input);
+ const dialog=$('preview43');
+ $('summary43').textContent=label+' · '+input.pairs.length+' 组题 · '+input.attempts.length+' 次作答 · '+Object.values(input.wrongBook).filter(w=>w.active).length+' 道待复习'+(input.activeSession?' · 有未完成进度':'');
+ $('merge43').onclick=()=>{dialog.close();apply43(input,false)};
+ $('replace43').onclick=()=>{dialog.close();showConfirm('确认覆盖当前数据？','将先发起当前备份下载，并在本机保留一次导入前快照。请检查下载文件。',()=>apply43(input,true),'备份并覆盖')};
+ dialog.showModal()
+}
+async function rollback43(){
+ try{
+ const prev=db&&!useLocalFallback?await new Promise((ok,no)=>{const r=db.transaction('app').objectStore('app').get('rollback43');r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)}):JSON.parse(localStorage.getItem(DB_NAME+'.rollback43'));
+ if(prev)preview43(prev,'上次导入前');else showToast('暂无导入前快照')
+ }catch(e){showToast(e.message)}
+}
+async function importFile(file){
+ try{
+ const obj=JSON.parse(await file.text());
+ if(obj.schemaVersion===2){
+ check(obj.app==='Baihuafen'&&obj.checksum===await digest(obj.data),'备份校验失败，文件可能已损坏');preview43(obj.data,'校验通过')
+ }else{
+ check(obj.schemaVersion===1&&(!obj.app||obj.app==='百化分双向记忆训练器'),'不支持此备份版本');preview43(obj.state||obj,'旧版备份 · 格式通过')
+ }
+ }catch(e){showToast('无法导入，'+e.message)}finally{$('importFile').value=''}
+}
+
 function showConfirm(title,text,onOk,okLabel='确认'){pendingConfirm=onOk;$('confirmTitle').textContent=title;$('confirmText').textContent=text;$('confirmOk').textContent=okLabel;$('confirmBackdrop').classList.remove('hidden');}
 function hideConfirm(){$('confirmBackdrop').classList.add('hidden');pendingConfirm=null;}
-async function importFile(file,replace){try{const obj=JSON.parse(await file.text());const incoming=obj.state||obj;if(!incoming||incoming.schemaVersion!==1)throw new Error('备份文件格式或版本不正确。');if(replace){exportData(true);state=normalizeState(incoming);await persist();showToast('已替换数据；原数据备份已下载。');}else{state=mergeStates(state,obj);await persist();showToast('导入完成：题库与记录已合并。');}renderHome();renderBank();renderStats();if(currentView==='practice')renderPractice();}catch(e){showToast('导入失败：'+e.message);}finally{$('importFile').value='';}}
 function addPair(p,d,note){parseDecimal(p);parseDecimal(d);if(parseDecimal(p).n<=0n||parseDecimal(d).n<=0n)throw new Error('百分数和分母必须大于0。');const key=pairKey(p,d);if(state.pairs.some(x=>pairKey(x.percent,x.denominator)===key))throw new Error('该对应关系已经存在，不能重复添加。');const pair=makePair(p,d,note,false);if(getPair(pair.id))pair.id=uid();state.pairs.push(pair);}
 
 function bindEvents(){document.querySelectorAll('.nav button').forEach(btn=>btn.addEventListener('click',()=>switchView(btn.dataset.view)));$('startBtn').onclick=()=>{if(state.activeSession){showConfirm('开始新一轮？','当前有一轮未完成的练习。开始新一轮会结束当前进度；已经提交的作答记录仍会保留。',()=>{state.activeSession=null;persist().then(()=>startSession('all'));});}else startSession('all');};$('resumeBtn').onclick=()=>switchView('practice');$('wrongBtn').onclick=()=>{
@@ -523,8 +672,10 @@ function bindEvents(){document.querySelectorAll('.nav button').forEach(btn=>btn.
  if(state.activeSession)showConfirm('开始错题专项？','当前轮次将结束，已提交的记录会保留。',run);else run()
 };$('pauseBtn').onclick=()=>switchView('home');$('bankSearch').addEventListener('input',renderBank);['bankRelationFilter','bankEnabledFilter','bankSort'].forEach(id=>$(id).addEventListener('change',renderBank));$('showAllBtn').onclick=async()=>{state.pairs.forEach(p=>p.enabled=true);await persist();renderBank();renderHome();};$('hideAllBtn').onclick=()=>showConfirm('停用全部题目？','这只会暂停出题，不会删除题目或练习记录。之后可以逐题重新启用。',async()=>{state.pairs.forEach(p=>p.enabled=false);await persist();renderBank();renderHome();});
   $('addPairForm').addEventListener('submit',async e=>{e.preventDefault();try{addPair($('newPercent').value.trim(),$('newDenom').value.trim(),$('newNote').value.trim());await persist();$('addPairForm').reset();renderBank();renderHome();showToast('已添加到统一题库。');}catch(err){showToast(err.message);}});
-  $('exportBtn').onclick=()=>exportData(true);$('importBtn').onclick=()=>{$('importFile').dataset.replace='false';$('importFile').click();};$('replaceBtn').onclick=()=>showConfirm('替换本设备全部数据？','程序会先下载当前数据的 JSON 备份，再使用导入文件替换本设备的题库、错题、成绩和进度。请确认你确实需要替换。',()=>{$('importFile').dataset.replace='true';$('importFile').click();},'备份并替换');$('importFile').addEventListener('change',e=>{const file=e.target.files?.[0];if(file)importFile(file,e.target.dataset.replace==='true');});
-  $('confirmCancel').onclick=hideConfirm;$('confirmOk').onclick=()=>{const fn=pendingConfirm;hideConfirm();if(fn)fn();};$('confirmBackdrop').addEventListener('click',e=>{if(e.target===$('confirmBackdrop'))hideConfirm();});
+  $('exportBtn').onclick=()=>exportData();$('importBtn').onclick=()=>$('importFile').click();$('undo43').onclick=rollback43;
+ $('importFile').onchange=e=>{if(e.target.files[0])importFile(e.target.files[0])};
+ window.visualViewport?.addEventListener('resize',()=>{if(document.activeElement===$('answerInput'))requestAnimationFrame(alignAnswer)});
+ $('confirmCancel').onclick=hideConfirm;$('confirmOk').onclick=()=>{const fn=pendingConfirm;hideConfirm();if(fn)fn();};$('confirmBackdrop').addEventListener('click',e=>{if(e.target===$('confirmBackdrop'))hideConfirm();});
   $('newPercent').addEventListener('keydown',e=>{if(e.key==='Enter'){$('newDenom').focus();}});
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('confirmBackdrop').classList.contains('hidden'))hideConfirm();});
 }
