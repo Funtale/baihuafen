@@ -2,7 +2,7 @@
 
 // Cache names are namespaced to this app. Never delete unrelated origin caches.
 const CACHE_PREFIX = 'baihuafen-trainer-share-';
-const CACHE_NAME = `${CACHE_PREFIX}v4.3`;
+const CACHE_NAME = `${CACHE_PREFIX}v4.3.1`;
 const APP_SCOPE_URL = new URL(self.registration.scope);
 const PRECACHE_PATHS = [
   './',
@@ -19,7 +19,12 @@ const INDEX_URL = new URL('index.html', APP_SCOPE_URL).href;
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
     const cache = await caches.open(CACHE_NAME);
-    await cache.addAll(PRECACHE_URLS);
+    // Pages may redirect index.html to the directory. A redirected response
+    // cannot be used for an offline navigation in manual redirect mode.
+    await cache.addAll(PRECACHE_URLS.filter(url => url !== INDEX_URL));
+    const home = await cache.match(APP_SCOPE_URL.href);
+    if (!home || home.redirected) throw new Error('Missing offline home');
+    await cache.put(INDEX_URL, home);
     await self.skipWaiting();
   })());
 });
